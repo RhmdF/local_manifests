@@ -37,8 +37,8 @@
 
     <!-- Kernel -->
     <project
-        path="kernel/xiaomi/sm6150"
-        name="los_kernel_xiaomi_sm6150"
+        path="kernel/xiaomi/sweet"
+        name="kernel_xiaomi_sm6150"
         remote="manipvlator"
         revision="bka" />
     
