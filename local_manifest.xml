@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote
+        name="manipvlator"
+        fetch="https://github.com/RhmdF/" />
+    <remote
+        name="memec"
+        fetch="https://gitlab.com/unsatifsed27" />
+    <remote
+        name="hw"
+        fetch="https://github.com/PixelOS-AOSP" />
+    <remote
+        name="wrdn"
+        fetch="https://github.com/Wrdn28/keys" />
+
+    <!-- Device -->
+    <project
+        path="device/xiaomi/sweet"
+        name="device_xiaomi_sweet"
+        remote="manipvlator"
+        revision="tre13" />
+  
+    <!-- Vendor -->
+    <project
+        path="vendor/xiaomi/sweet"
+        name="vendor_xiaomi_sweet"
+        remote="manipvlator"
+        revision="ven13" />
+
+    <!-- Hardware Xiaomi -->
+    <project
+        path="hardware/xiaomi"
+        name="hardware_xiaomi"
+        remote="hw"
+        revision="thirteen" />
+
+    <!-- Kernel -->
+    <project
+        path="kernel/xiaomi/sm6150"
+        name="los_kernel_xiaomi_sm6150"
+        remote="manipvlator"
+        revision="bka" />
+    
+    <project
+        path="vendor/arrow-priv/keys"
+        name="keys"
+        remote="wrdn"
+        revision="14.0" />
+
+    <!-- MIUI Camera -->
+    <project
+        path="vendor/xiaomi/sweet-miuicamera"
+        name="miuicamera"
+        remote="memec"
+        revision="leica" />
+    
+    <project
+        path="packages/apps/ViPER4AndroidFX"
+        name="packages_apps_ViPER4AndroidFX"
+        remote="manipvlator"
+        revision="17" />
+    
+    <project
+        path="vendor/dolby"
+        name="sony_vendor_dolby"
+        remote="manipvlator"
+        revision="13" />
+    
+</manifest>
