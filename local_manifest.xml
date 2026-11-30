@@ -12,7 +12,7 @@
         fetch="https://github.com/PixelOS-AOSP" />
     <remote
         name="wrdn"
-        fetch="https://github.com/Wrdn28/keys" />
+        fetch="https://github.com/Wrdn28" />
 
     <!-- Device -->
     <project
