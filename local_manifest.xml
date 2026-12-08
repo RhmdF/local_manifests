@@ -2,31 +2,38 @@
 <manifest>
 
     <remote
-        name="manipvlator"
+        name="rhmd"
         fetch="https://github.com/RhmdF/" />
-    <remote
-        name="memec"
-        fetch="https://gitlab.com/unsatifsed27" />
     <remote
         name="hw"
         fetch="https://github.com/PixelOS-AOSP" />
     <remote
-        name="wrdn"
-        fetch="https://github.com/Wrdn28" />
+        name="ghnkz"
+        fetch="https://github.com/Ghnkz" />
 
     <!-- Device -->
     <project
         path="device/xiaomi/sweet"
-        name="device_xiaomi_sweet"
-        remote="manipvlator"
-        revision="tre13" />
+        name="android_device_xiaomi_sweet"
+        remote="rhmd"
+        revision="13" />
+     <project
+        path="device/xiaomi/sm6150-common"
+        name="device_xiaomi_sm6150-common"
+        remote="rhmd"
+        revision="13" />
   
     <!-- Vendor -->
     <project
         path="vendor/xiaomi/sweet"
-        name="vendor_xiaomi_sweet"
-        remote="manipvlator"
-        revision="ven13" />
+        name="android_vendor_xiaomi_sweet"
+        remote="rhmd"
+        revision="13" />
+    <project
+        path="vendor/xiaomi/sm6150-common"
+        name="vendor_xiaomi_sm6150-common"
+        remote="rhmd"
+        revision="13" />
 
     <!-- Hardware Xiaomi -->
     <project
@@ -39,32 +46,26 @@
     <project
         path="kernel/xiaomi/sweet"
         name="kernel_xiaomi_sm6150"
-        remote="manipvlator"
+        remote="rhmd"
         revision="bka" />
     
+    <!-- Addons -->
     <project
-        path="vendor/arrow-priv/keys"
-        name="keys"
-        remote="wrdn"
-        revision="14.0" />
+        path="vendor/lineage-priv"
+        name="vendor_lineage-priv"
+        remote="ghnkz"
+        revision="master" />
 
-    <!-- MIUI Camera -->
+    <!-- MIUI Camera & Dolby -->
     <project
         path="vendor/xiaomi/sweet-miuicamera"
-        name="miuicamera"
-        remote="memec"
-        revision="leica" />
-    
-    <project
-        path="packages/apps/ViPER4AndroidFX"
-        name="packages_apps_ViPER4AndroidFX"
-        remote="manipvlator"
-        revision="17" />
-    
-    <project
-        path="vendor/dolby"
-        name="sony_vendor_dolby"
-        remote="manipvlator"
+        name="vendor_xiaomi_sweet-miuicamera"
+        remote="rhmd"
         revision="13" />
+    <project
+        path="vendor/lunaris/dolby"
+        name="vendor_lunaris_dolby"
+        remote="rhmd"
+        revision="tiramisu" />
     
 </manifest>
