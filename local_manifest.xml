@@ -44,10 +44,10 @@
 
     <!-- Kernel -->
     <project
-        path="kernel/xiaomi/sweet"
-        name="kernel_xiaomi_sm6150"
+        path="kernel/xiaomi/sm6150"
+        name="android_kernel_xiaomi_sm6150"
         remote="rhmd"
-        revision="bka" />
+        revision="13" />
     
     <!-- Addons -->
     <project
