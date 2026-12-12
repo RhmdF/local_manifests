@@ -62,10 +62,5 @@
         name="vendor_xiaomi_sweet-miuicamera"
         remote="rhmd"
         revision="13" />
-    <project
-        path="vendor/lunaris/dolby"
-        name="vendor_lunaris_dolby"
-        remote="rhmd"
-        revision="tiramisu" />
     
 </manifest>
